@@ -125,7 +125,7 @@ wheels = [
 
 [[package]]
 name = "cantools"
-version = "45.2.0"
+version = "46.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argparse-addons" },
@@ -134,9 +134,9 @@ dependencies = [
     { name = "python-can" },
     { name = "textparser" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/61/e5/501cdd6730ceea964b7feb570303729a53f26b4808fb66f79cd74547fd15/cantools-45.2.0.tar.gz", hash = "sha256:55d380f608c4cce0b45522b05ee2a32205ffff6cbc4c4cc9a3de85ac20ed55e9", size = 1078830, upload-time = "2026-11-17T09:21:52.667Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5d/02/91133ed1cf83f8bb5a44e392c5fb6026e1aa9c114a5ecb987120ec2b9146/cantools-46.0.0.tar.gz", hash = "sha256:d29b69f5d91e915d1e280094806f2d6e908817c72d763c4c96779e381598bea1", size = 1122296, upload-time = "2026-12-14T16:59:27.847Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/7a/baac7b7698df65c3362315a3e92a525a9496e7a88ea0dc0617cb0622cdcf/cantools-45.2.0-py3-none-any.whl", hash = "sha256:6696219fc778da1b7377484fb7469e9908ec714294f88c1966017b80e72690fc", size = 175171, upload-time = "2026-11-17T09:21:51.115Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/a0/9af6a819d1d44fc3c47ec98c0242523cd234fc495700a797a0429ead7ee4/cantools-46.0.0-py3-none-any.whl", hash = "sha256:2eba8f8f6c10f63b74f5efb8c94ec544470d8618f3493593a53b17fd632038c5", size = 183440, upload-time = "2026-12-14T16:59:26.4Z" },
 ]
 
 [[package]]
