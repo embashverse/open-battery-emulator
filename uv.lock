@@ -728,16 +728,16 @@ wheels = [
 
 [[package]]
 name = "python-can"
-version = "4.6.1"
+version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
-    { name = "typing-extensions" },
+    { name = "typing-extensions", marker = "python_full_version < '3.12'" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/74/f9/a9d99d36dd33be5badb747801c9255c3c526171a5542092eaacc73350fb8/python_can-4.6.1.tar.gz", hash = "sha256:290fea135d04b8504ebff33889cc6d301e2181a54099116609f940825ffe5005", size = 1206049, upload-time = "2025-08-12T07:44:58.314Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/ae/6fe4a5d1e970ab695d26657b0dc6c8a432df56a475aff7bab5bbda603bc2/python_can-4.7.0.tar.gz", hash = "sha256:081931457a878fc5620e3214752288360dd2b300a0d51e44e7fc2bec7530e8f4", size = 1295263, upload-time = "2026-12-19T14:10:31.52Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/34/e4ac153acdbcfba7f48bc73d6586a74c91cc919fcc2e29acbf81be329d1f/python_can-4.6.1-py3-none-any.whl", hash = "sha256:17f95255868a95108dcfcb90565a684dad32d5a3ebb35afd14f739e18c84ff6c", size = 276996, upload-time = "2025-08-12T07:44:56.55Z" },
+    { url = "https://files.pythonhosted.org/packages/23/36/dbdeacea852c5be47c326381fb871809ca55d105b5bf35998085573f9bab/python_can-4.7.0-py3-none-any.whl", hash = "sha256:b0f0c35ee05389ba5069feff6b061e9d430afb92f20f0209edf56dcffc3f167b", size = 303871, upload-time = "2026-12-19T14:10:29.985Z" },
 ]
 
 [[package]]
